@@ -1,0 +1,192 @@
+html,
+body,
+#root {
+  height: 100%;
+}
+.app-layout,
+.ant-layout {
+  min-height: 100%;
+}
+
+.sider-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.menu-top {
+  flex: 1 1 auto;
+}
+.menu-bottom {
+  margin-top: auto;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding-top: 8px;
+}
+
+/* Top Header Styles */
+.top-header {
+  background: #fff !important;
+  padding: 0 24px !important;
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  border-bottom: 1px solid #f0f0f0 !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06) !important;
+}
+
+.header-left {
+  flex: 1;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+}
+
+.role-indicator {
+  padding: 8px 16px;
+  background: #fafafa;
+  border-radius: 20px;
+  border: 1px solid #e8e8e8;
+}
+
+.user-dropdown {
+  height: 40px !important;
+  border-radius: 20px !important;
+  padding: 0 16px !important;
+  border: 1px solid #d9d9d9 !important;
+  background: #fff !important;
+}
+
+.user-dropdown:hover {
+  border-color: #722ed1 !important;
+  color: #722ed1 !important;
+}
+
+/* Connections Page Styles */
+.connections-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.connections-page h2 {
+  color: #262626;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 32px;
+  text-align: center;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 16px;
+}
+
+.connection-section {
+  background: #fafafa;
+  border: 1px solid #e8e8e8;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.connection-section:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-color: #d9d9d9;
+}
+
+.connection-section h3 {
+  color: #262626;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+}
+
+.connection-section h3::before {
+  content: "🔌";
+  margin-right: 8px;
+  font-size: 16px;
+}
+
+.connection-section input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: "Monaco", "Menlo", "Ubuntu Mono", monospace;
+  background: #fff;
+  transition: all 0.3s ease;
+}
+
+.connection-section input[type="password"] {
+  letter-spacing: 2px;
+}
+
+.connection-section input:focus {
+  outline: none;
+  border-color: #1890ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+.connection-section input::placeholder {
+  color: #bfbfbf;
+  font-style: italic;
+  letter-spacing: normal;
+}
+
+.connection-section input:not(:placeholder-shown) {
+  background: #f6ffed;
+  border-color: #52c41a;
+}
+
+/* Demo Tool Styles */
+.demo-tool-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.demo-btn {
+  height: 60px !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+  transition: all 0.3s ease !important;
+  border: 2px solid #722ed1 !important;
+  background: linear-gradient(135deg, #722ed1, #531dab) !important;
+  color: white !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  padding: 0 16px !important;
+}
+
+.demo-btn:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15) !important;
+  background: linear-gradient(135deg, #531dab, #391085) !important;
+  color: white !important;
+  border-color: #531dab !important;
+}
+
+.demo-btn:focus {
+  background: linear-gradient(135deg, #722ed1, #531dab) !important;
+  color: white !important;
+  border-color: #722ed1 !important;
+}
+
+@media (max-width: 768px) {
+  .demo-tool-buttons {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .demo-btn {
+    height: 50px !important;
+    font-size: 14px !important;
+  }
+}
